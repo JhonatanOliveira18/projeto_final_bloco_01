@@ -14,7 +14,7 @@ public class ProdutoController implements IProdutoRepository {
 	@Override
 	public void cadastrarProduto(Produto produto) {
 		listaProdutos.add(produto);
-		System.out.println("\nO produto " + produto.getNome() + " foi cadastrado com sucesso!");
+		System.out.println("\nO produto " + produto.getNome() + " foi cadastrado com sucesso! ");
 
 	}
 
