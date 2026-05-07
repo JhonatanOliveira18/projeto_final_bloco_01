@@ -1,7 +1,7 @@
 package ecommerce_jhonsalgados.model;
 
 public class Bebida extends Produto {
-	
+
 	private String sabor;
 	private int tipoRecipiente;
 	private int tipoBebida;
@@ -40,39 +40,34 @@ public class Bebida extends Produto {
 	@Override
 	public void visualizar() {
 		super.visualizar();
-		
+
 		String recipiente = "";
-		
-	    switch(this.tipoRecipiente) {
-	        case 1: 
-	        	recipiente = "Garrafa";
-	        	break;
-	        case 2:
-	        	recipiente = "Latinha";
-	        	break;
-	        default: 
-	        	recipiente = "Opção inexistente.";
-	    }
-	    
-	    String categoriaBebida = "";
-	    switch(this.tipoBebida) {
-	        case 1:
-	        	categoriaBebida = "Suco";
-	        	break;
-	        case 2: 
-	        	categoriaBebida = "Refrigerante";
-	        default: 
-	        	categoriaBebida = "Opção inexistente.";
-	    }
-		
+
+		switch (this.tipoRecipiente) {
+		case 1:
+			recipiente = "Garrafa";
+			break;
+		case 2:
+			recipiente = "Latinha";
+			break;
+		default:
+			recipiente = "Opção inexistente.";
+		}
+
+		String categoriaBebida = "";
+		switch (this.tipoBebida) {
+		case 1:
+			categoriaBebida = "Suco";
+			break;
+		case 2:
+			categoriaBebida = "Refrigerante";
+		default:
+			categoriaBebida = "Opção inexistente.";
+		}
+
 		System.out.println("Sabor da bebida: " + this.sabor);
 		System.out.println("Recipiente: " + recipiente);
 		System.out.println("Tipo da bebida: " + categoriaBebida);
 	}
-	
-	
-	
-	
-	
-	
+
 }
